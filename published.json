@@ -396,10 +396,10 @@
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
   },
   "draft-vendredi-six-plateformes-plus-tard-personne-n-a-choisi-le-film-1790248217931-1": {
-    "at": "2026-12-21T19:40:45.719Z",
+    "at": "2026-12-22T17:24:24.583Z",
     "publisher": "buffer",
     "status": "failed",
-    "publishError": "Buffer API: Scheduled time must be in the future"
+    "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
   },
   "draft-samedi-octobre-arrive-avec-des-passagers-clandestins-1790248270974-2": {
     "at": "2026-12-21T19:40:47.227Z",
