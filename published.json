@@ -111,10 +111,10 @@
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
   },
   "draft-ton-cerveau-peut-arreter-de-faire-le-suivi-1788118451998-1": {
-    "at": "2026-12-21T19:40:31.564Z",
+    "at": "2026-12-22T17:24:11.274Z",
     "publisher": "buffer",
     "status": "failed",
-    "publishError": "Buffer API: Scheduled time must be in the future"
+    "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
   },
   "draft-lundi-si-tes-abonnements-pesaient-vraiment-ta-balance-dirait-quoi-1788177312648-0": {
     "at": "2026-08-31T12:03:07.269Z",
