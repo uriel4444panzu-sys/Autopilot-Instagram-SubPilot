@@ -364,10 +364,10 @@
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
   },
   "draft-vendredi-la-recompense-que-personne-ne-veut-recevoir-1789908957067-4": {
-    "at": "2026-12-21T19:40:41.214Z",
+    "at": "2026-12-22T17:24:20.057Z",
     "publisher": "buffer",
     "status": "failed",
-    "publishError": "Buffer API: Scheduled time must be in the future"
+    "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
   },
   "draft-samedi-ton-budget-voyage-avec-des-bagages-automatiques-1789908992170-5": {
     "at": "2026-12-21T19:40:42.715Z",
