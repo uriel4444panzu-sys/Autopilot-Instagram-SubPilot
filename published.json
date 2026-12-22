@@ -352,10 +352,10 @@
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
   },
   "draft-mercredi-meme-prix-affiche-cadence-differente-1789908870403-2": {
-    "at": "2026-12-21T19:40:37.821Z",
+    "at": "2026-12-22T17:24:16.952Z",
     "publisher": "buffer",
     "status": "failed",
-    "publishError": "Buffer API: Scheduled time must be in the future"
+    "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
   },
   "draft-jeudi-une-decision-prise-pas-un-parcours-du-combattant-1789908905770-3": {
     "at": "2026-12-21T19:40:39.679Z",
