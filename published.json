@@ -396,7 +396,7 @@
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
   },
   "draft-vendredi-six-plateformes-plus-tard-personne-n-a-choisi-le-film-1790248217931-1": {
-    "at": "2026-12-22T17:24:24.583Z",
+    "at": "2026-12-23T17:02:06.960Z",
     "publisher": "buffer",
     "status": "failed",
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
