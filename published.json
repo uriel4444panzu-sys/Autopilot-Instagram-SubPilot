@@ -370,7 +370,7 @@
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
   },
   "draft-samedi-ton-budget-voyage-avec-des-bagages-automatiques-1789908992170-5": {
-    "at": "2026-12-24T17:02:45.869Z",
+    "at": "2026-12-25T17:04:31.723Z",
     "publisher": "buffer",
     "status": "failed",
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
