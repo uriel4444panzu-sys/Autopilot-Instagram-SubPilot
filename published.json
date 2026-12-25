@@ -111,7 +111,7 @@
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
   },
   "draft-ton-cerveau-peut-arreter-de-faire-le-suivi-1788118451998-1": {
-    "at": "2026-12-24T17:02:34.346Z",
+    "at": "2026-12-25T17:04:21.892Z",
     "publisher": "buffer",
     "status": "failed",
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
