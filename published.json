@@ -346,7 +346,7 @@
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
   },
   "draft-mardi-la-vue-qui-remet-chaque-euro-recurrent-a-sa-place-1789908828599-1": {
-    "at": "2026-12-25T17:04:25.962Z",
+    "at": "2026-12-26T16:01:40.665Z",
     "publisher": "buffer",
     "status": "failed",
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
