@@ -105,7 +105,7 @@
     "scheduledAt": "2026-09-20T08:00:00.000Z"
   },
   "draft-les-petites-fuites-font-les-gros-mois-1788118414399-0": {
-    "at": "2026-12-25T17:04:20.240Z",
+    "at": "2026-12-26T16:01:30.899Z",
     "publisher": "buffer",
     "status": "failed",
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
