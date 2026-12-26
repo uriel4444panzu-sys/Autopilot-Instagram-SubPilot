@@ -390,7 +390,7 @@
     "scheduledAt": "2026-09-27T08:00:00.000Z"
   },
   "draft-vendredi-ton-suivi-ne-s-arrete-pas-a-un-ecran-1790248163262-0": {
-    "at": "2026-12-25T17:04:33.074Z",
+    "at": "2026-12-26T16:01:54.100Z",
     "publisher": "buffer",
     "status": "failed",
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
