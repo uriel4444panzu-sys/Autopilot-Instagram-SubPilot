@@ -364,7 +364,7 @@
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
   },
   "draft-vendredi-la-recompense-que-personne-ne-veut-recevoir-1789908957067-4": {
-    "at": "2026-12-27T16:48:07.005Z",
+    "at": "2026-12-28T20:37:41.194Z",
     "publisher": "buffer",
     "status": "failed",
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
