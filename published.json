@@ -358,7 +358,7 @@
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
   },
   "draft-jeudi-une-decision-prise-pas-un-parcours-du-combattant-1789908905770-3": {
-    "at": "2026-12-28T20:37:39.968Z",
+    "at": "2026-12-29T17:43:38.334Z",
     "publisher": "buffer",
     "status": "failed",
     "publishError": "Buffer API: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
